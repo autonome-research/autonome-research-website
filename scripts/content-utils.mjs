@@ -3,6 +3,9 @@ import sanitizeHtml from 'sanitize-html';
 
 const unsafeMarkup = /<(?:script|iframe|object|embed|svg|math)\b|\son[a-z]+\s*=|(?:href|src)\s*=\s*["']?\s*(?:javascript|vbscript|data):/i;
 
+/** OSS entries get their own page only once they have a Markdown body. */
+export const hasDetailPage = (type, body) => type !== 'oss' || body.trim() !== '';
+
 /** Render CMS-authored Markdown through a strict allowlist. */
 export function renderMarkdown(markdown, source = 'Markdown') {
   const rendered = marked.parse(markdown, { async: false });

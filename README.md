@@ -22,13 +22,13 @@ npm run preview   # preview dist/ after a build
 
 ## Content publishing
 
-Markdown is the source of truth. Do not edit generated files under `blog/<slug>/` or `research/<slug>/`; `npm run generate` recreates them and removes stale generated routes.
+Markdown is the source of truth. Do not edit generated files under `blog/<slug>/`, `research/<slug>/`, or `oss/`; `npm run generate` recreates them and removes stale generated routes.
 
 ### Pages CMS
 
 1. Sign in at [pagescms.org](https://pagescms.org) with an authorized GitHub account.
 2. Open `autonome-research/autonome-research-website`.
-3. Choose **Blog posts** or **Research fields**.
+3. Choose **Blog posts**, **Research fields**, or **OSS applications**.
 4. Leave **Published** disabled while drafting.
 5. Save edits, then enable **Published** when ready.
 6. Pages CMS commits the Markdown to `main`; GitHub Actions validates and deploys it.
@@ -43,13 +43,19 @@ Files live in `content/blog/<slug>.md` and require `title`, `articleTitle`, `slu
 
 Files live in `content/research/<slug>.md` and require `title`, `slug`, `field`, unique integer `order`, `summary`, and boolean `published`. `status` is optional.
 
-The build rejects malformed dates or slugs, duplicate routes or research ordering, unsafe Markdown HTML, missing assets, and broken internal links. Diagnostics identify the source file or emitted asset.
+### OSS schema
+
+Files live in `content/oss/<slug>.md` and require `title`, `slug`, `category`, unique integer `order`, `summary`, `status`, and boolean `published`. `version`, `license`, `icon` (a site path), and `source_url` (https) are optional.
+
+An entry with a Markdown body gets a detail page at `/oss/<slug>/`; without one it is only listed. `downloads` is an optional list of `platform`, `detail`, and `url` (https). A download without a `url` is shown as not yet available.
+
+The build rejects malformed dates or slugs, duplicate routes or ordering, unsafe Markdown HTML, missing assets, and broken internal links. Diagnostics identify the source file or emitted asset.
 
 ## Generated outputs
 
 `npm run generate` creates:
 
-- Blog and research indexes and detail pages
+- Blog, research, and OSS indexes and detail pages
 - `public/feed.xml`
 - `public/sitemap.xml`
 - `public/robots.txt`

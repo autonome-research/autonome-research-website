@@ -1,6 +1,8 @@
+import './mark.js';
+
 const menu = document.querySelector('.menu-button');
 const nav = document.querySelector('#site-nav');
-const header = document.querySelector('.site-header');
+const headerActions = document.querySelector('.header-actions');
 
 function setMenu(open, restoreFocus = false) {
   nav.classList.toggle('open', open);
@@ -36,7 +38,7 @@ if (savedTheme === 'light' || savedTheme === 'dark') {
 const themeToggle = document.createElement('button');
 themeToggle.className = 'theme-toggle';
 themeToggle.type = 'button';
-header.append(themeToggle);
+headerActions.append(themeToggle);
 
 function updateThemeButton() {
   const current = document.documentElement.dataset.theme || systemTheme();

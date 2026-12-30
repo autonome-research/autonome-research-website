@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "pub_date": "2026-12-30T21:45:16Z",
+  "notes": "",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVkllUjdZaGRGZFh3MW1rWmpRSDNtYUxhRDVXUEhvNTNYQUphRVRJa2tjL3orMVkwaTg1VThiZnQzQklFa3JHZ0RkcEpxbUl5N1VEN21saTAxZlVYY2J4dDVXd3V4dVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY1Mzc4CWZpbGU6TXljZWxpdW1kLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMApvOUNqdElpV3RvMk12SS9wVDhIa2FFVzdGNFZxcGF3eEg0bUhmcmdJaWhMdDA0WVBGd05zRWpCQXV5V05ndU9YSnJnajRoWWhkeVVuQ2c1Y2FtQnJCdz09Cg==",
+      "url": "https://github.com/autonome-research/myceliumd-desktop/releases/download/v0.1.0/Myceliumd_0.1.0_aarch64.app.tar.gz"
+    }
+  }
+}

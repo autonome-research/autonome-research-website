@@ -4,14 +4,15 @@ slug: myceliumd
 category: Research workspace
 order: 1
 summary: A desktop app for researchers to work with artificial intelligence on trusted servers. Encrypted, sandboxed, with common research tool integration available.
-status: In development
-version: 0.1.0 (pre-release)
+status: Beta for macOS
+version: 0.1.1 (beta)
 license: MIT
 icon: /myceliumd-icon.png
 source_url: https://github.com/autonome-research/myceliumd
 downloads:
   - platform: macOS
-    detail: Disk image (.dmg), macOS 13 or later
+    detail: Disk image (.dmg), Apple Silicon, macOS 13 or later
+    url: https://github.com/autonome-research/myceliumd-desktop/releases/download/v0.1.1/Myceliumd_0.1.1_aarch64.dmg
   - platform: Linux
     detail: AppImage or .deb package
   - platform: Windows
@@ -27,6 +28,10 @@ Myceliumd does not send your work to anyone's service. It talks to models runnin
 
 Without a gateway the app opens, but has no model to ask.
 
+## Installing on a Mac
+
+Open the downloaded disk image and drag Myceliumd to Applications. It is signed and notarised by Apple, and it updates itself: when a newer version is out, the app fetches it and offers to restart.
+
 ## Versions
 
-**0.1.0** is in development. Release notes will appear here with the first download.
+**0.1.1** (beta) is the first public download, for Macs with Apple Silicon. Expect rough edges. All versions and their notes are on [GitHub](https://github.com/autonome-research/myceliumd-desktop/releases).
